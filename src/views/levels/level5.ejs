@@ -1,0 +1,19 @@
+<h1>Poziom 5</h1>
+
+<% if (locals.error) { %>
+    <p style="color: red;"><%= error %></p>
+<% } %>
+
+<div>
+    <p><strong>Twoje Słowo Klucz:</strong><%= word %></p>
+    <p><strong>Wymagany Algorytm:</strong><%= algorithm.toUpperCase() %></p>
+</div>
+
+<p><strong>Zadanie:</strong> Wygeneruj hash <%= algorithm.toUpperCase() %> dla powyższego słowa i wklej go poniżej.</p>
+
+<form action="/the-crypto-chamber" method="POST">
+    <label for="hashResult">Wprowadź Hash:</label><br>
+    <input type="text" id="hashResult" name="hashResult" required placeholder="Wpisz wygenerowany hash..." style="width: 300px;">
+    <br><br>
+    <button type="submit">Sprawdż</button>
+</form>
